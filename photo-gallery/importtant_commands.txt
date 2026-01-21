@@ -1,0 +1,26 @@
+ionic serve - to start the ionic server
+
+Capacitor Setup
+
+
+ionic build - to build the app
+ionic cap add ios - to add the ios project
+ionic cap add android - to add the android project
+ionic cap copy - Every time you perform a build 
+                (e.g. ionic build) that updates your 
+                web directory (default: www), you'll 
+                need to copy those changes into your 
+                native projects.
+ionic cap sync - After making updates to the native 
+                 portion of the code (such as adding 
+                 a new plugin), use the sync command.
+
+
+iOS Deployment
+To build an iOS app, you’ll need a Mac computer.
+https://ionicframework.com/docs/angular/your-first-app/deploying-mobile
+
+Android Deployment
+https://ionicframework.com/docs/angular/your-first-app/deploying-mobile
+ionic cap open android
+
